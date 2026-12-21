@@ -1,1 +1,0 @@
-# Academical-Summary-Project
