@@ -18,7 +18,37 @@ Bu Python aracı, **Google Gemini API (`gemini-3.5-flash-lite`)** kullanarak 1 i
 
 1. **Depoyu klonlayın:**
    ```bash
-   git clone https://github.com/drunkwithcoffee/Academical-Summary-Project.git
+   git clone [https://github.com/drunkwithcoffee/Academical-Summary-Project.git](https://github.com/drunkwithcoffee/Academical-Summary-Project.git)
    cd Academical-Summary-Project
    ```
 
+2. **Gerekli kütüphaneleri kurun:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Ortam değişkenlerini ayarlayın:**
+   Proje ana dizininde `.env` adında bir dosya oluşturun ve API anahtarınızı ekleyin:
+   ```env
+   GEMINI_API_KEY=buraya_api_anahtarinizi_yapistirin
+   ```
+
+## Kullanım
+
+Terminal veya PowerShell üzerinden betiği çalıştırın:
+
+```bash
+python main.py
+```
+
+- Program sizden en az 1, en fazla 3 PDF dosya yolu girmenizi ister (dosyayı doğrudan terminale sürükleyip bırakabilirsiniz).
+- İşlemi erken bitirmek için boş bırakıp `Enter` tuşuna basabilirsiniz.
+
+### Çıktı Dosyaları
+
+- `ozet_1_<makale_adi>.md`, `ozet_2_<makale_adi>.md`, ... : Her makalenin ayrıntılı akademik özeti.
+- `sentez_makale.md` : Birden fazla makale girildiğinde oluşturulan; Başlık, Öz, Giriş, Karşılaştırmalı Tartışma, Sonuç ve Birleşik Kaynakça bölümlerini içeren derleme makalesi.
+
+## Güvenlik Notu
+
+`.env` dosyanızı hiçbir zaman GitHub'a yüklemeyin. Bu dosya ve oluşturulan özet çıktıları `.gitignore` ile hariç tutulmuştur.
