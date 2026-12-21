@@ -1,0 +1,12 @@
+# Gizli API anahtarı
+.env
+
+# Kendi test PDF'lerin ve oluşan özet dosyaları
+*.pdf
+ozet_*.md
+sentez_makale.md
+
+# Sanal ortam ve Python önbellek klasörleri
+venv/
+.venv/
+__pycache__/
