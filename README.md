@@ -20,4 +20,5 @@ Bu Python aracı, **Google Gemini API (`gemini-3.5-flash-lite`)** kullanarak 1 i
    ```bash
    git clone https://github.com/drunkwithcoffee/Academical-Summary-Project.git
    cd Academical-Summary-Project
-   '''
+   ```
+
